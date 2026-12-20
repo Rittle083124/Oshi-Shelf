@@ -319,7 +319,7 @@ $('collageModes').onclick=e=>{const b=e.target.closest('[data-cmode]');if(!b)ret
 $('generateCollageBtn').onclick=async()=>{
 const items=filteredItems(),all=collageMode==='all',
 cols=all?10:Math.max(1,Math.min(10,Number($('cols').value)||5)),
-rows=all?Math.max(1,Math.ceil(items.length/10)):Math.max(1,Math.min(10,Number($('rows').value)||3)),
+rows=all?Math.max(1,Math.ceil(items.length/10)):Math.max(1,Math.min(10,Number($('rows').value)||5)),
 chosen=all?items:items.slice(0,cols*rows),
 pad=4,            /* 画像の周りの余白(px) */
 head=$('showNames').value==='yes'?40:0, /* 名前欄の高さ。名前なしなら0 */
